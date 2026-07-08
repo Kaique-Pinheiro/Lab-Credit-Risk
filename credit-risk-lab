@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credit Risk Lab — Regressão Logística ao vivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ECEFF3; --card:#FFFFFF; --ink:#17222C; --muted:#5D6B78;
+    --blue:#24589E; --red:#C43A2C; --green:#1E7A5A; --amber:#C08414;
+    --line:#D4DAE1; --mono:'IBM Plex Mono',ui-monospace,monospace;
+    --disp:'Archivo',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:var(--disp);padding:20px 14px 60px}
+  .wrap{max-width:1080px;margin:0 auto}
+
+  header{border-bottom:3px solid var(--ink);padding-bottom:14px;margin-bottom:18px}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  h1{font-size:clamp(24px,4vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin-top:4px}
+  h1 em{font-style:normal;color:var(--blue)}
+  .modelcard{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:12px;font-family:var(--mono);font-size:12px}
+  .modelcard b{font-weight:600;color:var(--blue)}
+  .modelcard span{color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:340px 1fr;gap:16px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+  .card h2{font-size:12px;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;font-weight:600}
+
+  .field{margin-bottom:16px}
+  .field .lab{display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px}
+  .field .lab b{font-weight:700}
+  .field .val{font-family:var(--mono);font-weight:600;color:var(--blue)}
+  input[type=range]{width:100%;accent-color:var(--blue);height:22px;cursor:pointer}
+  input[type=range]:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+  .derived{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:2px}
+  .derived b{color:var(--red);font-weight:600}
