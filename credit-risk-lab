@@ -38,3 +38,30 @@
   input[type=range]:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
   .derived{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:2px}
   .derived b{color:var(--red);font-weight:600}
+
+.pdbox{text-align:center;padding:14px 0 6px}
+  .pdnum{font-family:var(--mono);font-weight:600;font-size:clamp(40px,6vw,56px);line-height:1;transition:color .2s}
+  .pdlabel{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-top:6px}
+  .rating{display:inline-block;margin-top:10px;padding:4px 14px;border-radius:999px;font-family:var(--mono);font-weight:600;font-size:13px;border:1.5px solid currentColor}
+
+  svg{display:block;width:100%;height:auto}
+  .axislab{font-family:var(--mono);font-size:10px;fill:var(--muted)}
+  .note{font-size:12px;color:var(--muted);line-height:1.5;margin-top:10px}
+  .note code{font-family:var(--mono);font-size:11px;background:var(--paper);padding:1px 5px;border-radius:4px}
+
+  .contrib-row{display:flex;align-items:center;gap:8px;margin-bottom:7px;font-family:var(--mono);font-size:11.5px}
+  .contrib-row .cname{width:118px;color:var(--ink);flex-shrink:0}
+  .contrib-row .cbar{flex:1;height:14px;position:relative;background:var(--paper);border-radius:3px;overflow:hidden}
+  .contrib-row .cfill{position:absolute;top:0;bottom:0;border-radius:3px;transition:all .15s}
+  .contrib-row .cval{width:52px;text-align:right;font-weight:600;flex-shrink:0}
+
+  .elgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
+  .elgrid input[type=number]{width:100%;font-family:var(--mono);font-size:14px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+  .elformula{font-family:var(--mono);font-size:12px;background:var(--paper);border-radius:6px;padding:10px 12px;margin-top:10px;line-height:1.7}
+  .elresult{font-family:var(--mono);font-size:24px;font-weight:600;color:var(--red);margin-top:8px}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+  @media(max-width:820px){.two{grid-template-columns:1fr}}
+  .legend{display:flex;gap:16px;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:6px}
+  .dotk{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important}}
